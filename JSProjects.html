@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Projects</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <!-- main heading -->
+      <div class="main-heading-container">
+        <h1 class="main-heading">JS Projects</h1>
+      </div>
+
+      <!-- ===========Project 1========== -->
+      <div class="project-container">
+        <div class="project-heading-container">
+          <h2 class="project-heading">Project 01: Digital Counter</h2>
+        </div>
+        <label id="counterLabel">0</label><br /><br />
+        <button id="decreaseBtn" class="btn">Decrease</button>
+        <button id="resetBtn" class="btn">Reset</button>
+        <button id="increaseBtn" class="btn">Increase</button>
+      </div>
+
+      <!-- ===========Project 2========== -->
+      <div class="project-container">
+        <div class="project-heading-container">
+          <h2 class="project-heading">
+            Project 02: Number Guessing Game (1-60)
+          </h2>
+        </div>
+        <label for="" id="guessResult" class="guessDisplay"></label><br /><br />
+        <button class="btn" id="guessBtn">Guess Number</button>
+      </div>
+
+      <!-- ===========Project 3========== -->
+      <div class="project-container">
+        <div class="project-heading-container">
+          <h2 class="project-heading">Project 03: Temprature Conversion App</h2>
+        </div>
+        <div id="p3-container" class="shadow-dark">
+          <p id="tempText">Enter your temprature:</p>
+          <input type="number" id="tempValue" value="0" /><br />
+          <input type="radio" id="toFahrenheit" name="unit">
+          <label for="toFahrenheit" class="label-text">Celcius to Fehrenheit</label><br>
+          <input type="radio" id="toCelcius" name="unit">
+          <label for="toCelcius" class="label-text">Fahrenheit to Celcius</label><br>
+
+          <button class="btn tempBtn" onclick="convertTemp()" event.preventDefault();>Convert</button>
+          <p id="tempResult"></p>
+        </div>
+      </div>
+
+      
+      <!-- ===========Project 4========== -->
+      
+      <div class="project-container">
+        <div class="project-heading-container">
+          <h2 class="project-heading">
+            Project 04: Digital Clock
+          </h2>
+        </div>
+        <div class="clock-container shadow-dark">
+            <p class="clock" id="clock"></p>
+        </div>
+      </div>
+
+      <!-- ===========Project 5========== -->
+      <div class="project-container">
+        <div class="project-heading-container">
+          <h2 class="project-heading">Project 05: Stop Watch</h2>
+        </div>
+        <div class="clock-container shadow-dark">
+        <div class="clock" id="swDisplay">
+                00:00:00:00
+        </div>
+        <button onclick="startSW()"  class="btn">Start</button>
+        <button onclick="stopSW()" class="btn redBtn">Stop</button>
+        <button onclick="resetSW()"  class="btn blueBtn">Reset</button>
+      </div>
+        </div>
+
+        <!-- ===========Project 6========== -->
+        
+        <div class="project-container">
+        <div class="project-heading-container">
+          <h2 class="project-heading">Project 06: Calculator</h2>
+        </div>
+        <div class="calculator shadow-dark">
+        <div  class="calDisplay-container shadow-light">
+                <input readonly id="calDisplay">
+        </div>
+        <div class="calButtons">
+          <button onclick="appendToDisplay('7')" class="calBtn">7</button>
+          <button onclick="appendToDisplay('8')" class="calBtn">8</button>
+          <button onclick="appendToDisplay('9')" class="calBtn">9</button>
+          <button onclick="clearDisplay()" class="calBtn oprtBtn">C</button>
+          <button onclick="appendToDisplay('/')" class="calBtn oprtBtn">/</button>
+          <button onclick="appendToDisplay('4')" class="calBtn">4</button>
+          <button onclick="appendToDisplay('5')" class="calBtn">5</button>
+          <button onclick="appendToDisplay('6')" class="calBtn">6</button>
+          <button onclick="appendToDisplay('-')" class="calBtn oprtBtn">-</button>
+          <button onclick="appendToDisplay('*')" class="calBtn oprtBtn">X</button>
+          <button onclick="appendToDisplay('1')" class="calBtn">1</button>
+          <button onclick="appendToDisplay('2')" class="calBtn">2</button>
+          <button onclick="appendToDisplay('3')" class="calBtn">3</button>
+          <button onclick="appendToDisplay('+')" class="calBtn doubleWidth oprtBtn">+</button>
+          <button onclick="appendToDisplay('0')" class="calBtn">0</button>
+          <button onclick="appendToDisplay('00')" class="calBtn">00</button>
+          <button onclick="appendToDisplay('.')" class="calBtn">.</button>
+          <button onclick="calculate()" class="calBtn oprtBtn doubleWidth">=</button>
+        </div>
+      </div>
+        </div>
+      
+        
+        <!-- ===========Project 7========== -->
+
+        <div class="project-container">
+        <div class="project-heading-container">
+          <h2 class="project-heading">Project 07: Image Slider</h2>
+        </div>
+             <div class="slider">
+  <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" class="slide" alt="Mountain landscape">
+  <img src="https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?w=800" class="slide" alt="Snowy mountain">
+  <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800" class="slide" alt="Beautiful scenery">
+    <button class="prevBtn slideBtn" onclick="prevImg()"><</button>
+    <button class="nextBtn slideBtn" onclick="nextImg()">></button>
+</div>
+        </div>
+ <!-- ===========Project 8========== -->
+  
+<div class="project-container">
+<div class="project-heading-container">
+<h2 class="project-heading">Project 08: Weather App</h2>
+</div>
+    <div class="weather-app-container">
+        <div class="search">
+            <input type="text" id="city-input" placeholder="Enter city name">
+            <button class="btn" id="search-btn">Search</button>
+        </div>
+        <div class="weather-info">
+            <div id="location"></div>
+            <div id="temperature"></div>
+            <div id="description"></div>
+            <div id="weather-icon"></div>
+            <div id="humidity"></div>
+            <div id="wind"></div>
+        </div>
+    </div>
+
+    </div>
+
+    <footer>
+      <p class="footer-text">
+        &copy; 2024 JS Projects. All rights reserved. Developed by <a href="aamirnaseem.com">Aamir Naseem</a>
+      </p>
+    </footer>
+
+
+      <!-- js file -->
+      <script src="scripts.js"></script>
+    </div>
+  </body>
+</html>
